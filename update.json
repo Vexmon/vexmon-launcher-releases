@@ -1,13 +1,9 @@
 {
-  "version": "2.1.0",
-  "type": "installer",
-  "url": "https://github.com/Vexmon/vexmon-launcher-releases/releases/download/v2.1.0/Vexmon.Launcher_2.1.0_x64-setup.exe",
+  "version": "1.0.12",
+  "type": "jar",
+  "url": "https://github.com/Vexmon/vexmon-launcher-releases/releases/download/v1.0.12/vexmon-launcher.jar",
   "downloads": {
-    "windows-x64": "https://github.com/Vexmon/vexmon-launcher-releases/releases/download/v2.1.0/Vexmon.Launcher_2.1.0_x64-setup.exe",
-    "windows": "https://github.com/Vexmon/vexmon-launcher-releases/releases/download/v2.1.0/Vexmon.Launcher_2.1.0_x64-setup.exe",
-    "macos-arm64": "https://github.com/Vexmon/vexmon-launcher-releases/releases/download/v2.1.0/Vexmon.Launcher_2.1.0_aarch64.dmg",
-    "macos-x64": "https://github.com/Vexmon/vexmon-launcher-releases/releases/download/v2.1.0/Vexmon.Launcher_2.1.0_x64.dmg",
-    "macos": "https://github.com/Vexmon/vexmon-launcher-releases/releases/download/v2.1.0/Vexmon.Launcher_2.1.0_x64.dmg"
+    "jar": "https://github.com/Vexmon/vexmon-launcher-releases/releases/download/v1.0.12/vexmon-launcher.jar"
   },
-  "changelog": "Nuovo Vexmon Launcher per la nuova season. Scarica e apri l'installer: account e impostazioni restano."
+  "changelog": "Installa il nuovo Vexmon Launcher"
 }
